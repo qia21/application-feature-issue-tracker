@@ -21,7 +21,7 @@ This tool provides an operational log that standardizes:
 ## Data Schema
 
 Records are stored in memory as a list of dictionaries (`main_data`), structured as follows:
-'''python
+```python
 {
     "id": 1001, 1002, ...,      # int (unique identifier)
     "feature_name": "string",   # str (impacted product feature)
@@ -30,7 +30,7 @@ Records are stored in memory as a list of dictionaries (`main_data`), structured
     "status": "Open",           # Open | In Progress | Resolved | Closed
     "note": ["string", ...]     # list of str (chronological context)
 }
-'''
+```
 
 ## Menu Overview
 
