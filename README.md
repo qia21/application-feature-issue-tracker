@@ -1,6 +1,6 @@
 # Application Feature Issue Tracker
 
-Python CRUD application designed to centralize and monitor feature-level issues for digital product issue tracking. Built using standard Python (no external libraries).
+A terminal-based Python CRUD program that demonstrates feature-level issue recording and tracking for digital products, built using standard Python (no external libraries).
 
 ## Business Context & Problem Solved
 
