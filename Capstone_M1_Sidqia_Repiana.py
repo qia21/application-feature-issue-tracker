@@ -96,7 +96,7 @@ def read_menu(data):
     while True:
         print("\n" + "READ MENU".center(length))
         print("=" * length)
-        print("\n1. Show All Issues\n2. Search Issue by ID\n3. Search Issue by Severity\n4. Search by Status\n5. Back")
+        print("\n1. Show All Issues\n2. Search Issue by ID\n3. Search Issue by Severity\n4. Search Issue by Status\n5. Back")
         sub = input("Select option: ").strip()
         if sub == "1":
             show_all_issues(data)
